@@ -1,0 +1,1 @@
+# QFC4 Quran Fonts\n\nQFC4 tajweed Quran font bundles for on-demand download.\n\n- 121 ZIP bundles (5 pages each, ~500KB per bundle)\n- 604 total pages of QFC v4 tajweed fonts\n- Download bundles from the Releases page
